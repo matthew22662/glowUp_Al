@@ -1,0 +1,14 @@
+{
+  "name": "ponyatno-textbook-full",
+  "version": "7.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22 <23"
+  },
+  "scripts": {
+    "build": "node --check server.js && node --check app.js && node --check curriculum.js && node --check sources.js && node --check features.js && node --check lesson_engine.js && node verify.mjs && node verify_deep.mjs && node verify_book.mjs && node verify_all_books.mjs && node verify_textbooks.mjs && node verify_full_notes.mjs",
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  }
+}
